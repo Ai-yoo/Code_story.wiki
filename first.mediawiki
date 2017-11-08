@@ -1,4 +1,4 @@
-`public List selectAll(T object) {
+public List selectAll(T object) {
         //初始化字符串
         StringBuffer stringBuffer = new StringBuffer("select * from ");
         //创建对象的容器list集合
@@ -70,4 +70,4 @@
                 map.put(field.getName(), field.getGenericType().toString());
             }
         }
-    }`
+    }
